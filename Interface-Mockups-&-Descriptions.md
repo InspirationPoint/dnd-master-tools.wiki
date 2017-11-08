@@ -2,11 +2,11 @@ This page is for design mockup pictures with developers comments about functiona
 
 > _Example from different project (**drigexe**, we should delete it later):_
 
-_ This section provides a general description of **web pages**, that we plan to use in our project, and **navigation** between them._
+_This section provides a general description of **web pages**, that we plan to use in our project, and **navigation** between them._
 
  _There were defined **three types of users** in the system during the  process of decomposition: company user, provider user and customer. _
 
- _Also we made a decision to add **administrator** to perform managment of the system . _
+_Also we made a decision to add **administrator** to perform managment of the system ._
 
  _Each type of user will have a list of available actions and, therefore, a list of available web pages._
  
