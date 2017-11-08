@@ -1,4 +1,4 @@
-**This page is for design mockup pictures with developers comments about functional elements and expected user experience.**
+**This page is for design mockup pictures with developers comments about functionality of elements and expected user experience.**
 
 > _Example from different project (**drigexe**, we should delete it later):_
 
