@@ -1,16 +1,16 @@
-### Aloha, stranger! 
+## Aloha, stranger! 
 
-## We're glad to welcome you at D&D Master Tools project wiki!
+### We're glad to welcome you at D&D Master Tools project wiki!
 
 This project is just enthusiastic experiment to kill two birds with one stone:
 enjoying our hobbies and updating our web technologies knowledge through practice.
 
-You'd be interested in this project if you're:
+**You'd be interested in this project if you're:**
 
 * as passionate about role play board games, as we are;
 * interested in latest frontend technologies
 
-Final project should be useful for Dungeons & Dragons masters as multitask kit for:
+**Final project should be useful for Dungeons & Dragons masters as multitask kit for:**
 
 * managing atmosphere soundrack playlists during game session;
 * creeps and NPSs generation
@@ -18,7 +18,7 @@ Final project should be useful for Dungeons & Dragons masters as multitask kit f
 * lore library and world maps
 
 
-The project involves the use of following technologies:
+**The project involves the use of following technologies:**
 
 * latest Angular;
 * SASS;
