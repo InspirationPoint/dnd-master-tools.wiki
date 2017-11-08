@@ -1,16 +1,16 @@
 This page is for design mockup pictures with developers comments about functional elements and expected user experience.
 
-__Example from different project:
+_Example from different project:_
 
 > This section provides a general description of **web pages**, that we plan to use in our project, and **navigation** between them.
 
-There were defined **three types of users** in the system during the  process of decomposition: company user, provider user and customer. 
+> There were defined **three types of users** in the system during the  process of decomposition: company user, provider user and customer. 
 
-Also we made a decision to add **administrator** to perform managment of the system . 
+> Also we made a decision to add **administrator** to perform managment of the system . 
 
-Each type of user will have a list of available actions and, therefore, a list of available web pages.
+> Each type of user will have a list of available actions and, therefore, a list of available web pages.
  
-For navigation ease, hereinafter descriptions of this pages will be separated on  **four following sections**:
+> For navigation ease, hereinafter descriptions of this pages will be separated on  **four following sections**:
 
 
 Pages available for:
