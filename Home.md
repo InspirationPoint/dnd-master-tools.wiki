@@ -16,7 +16,8 @@ enjoying our hobbies and updating our web technologies knowledge through practic
 * creeps and NPSs generation
 * game score management
 * lore library and world maps
-(example list! **drigexe**, please, edit it due to your thoughts about it)
+
+_(example list! **drigexe**, please, edit it due to your thoughts about it)_
 
 
 **The project involves the use of following technologies:**
