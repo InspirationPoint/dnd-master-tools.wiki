@@ -12,7 +12,7 @@
 4. [UML diagram](#UMLDiagram)
 
 ## <a name = "GeneralEntities"> </a> General entities
-A series of entities was selected in our solution:
+A series of entities were selected in our solution:
 * [A user of a system](#User)
 * [User's role](#Role)
 * [Client's order](#Order)
