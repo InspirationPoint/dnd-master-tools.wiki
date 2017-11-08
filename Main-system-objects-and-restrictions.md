@@ -1,6 +1,6 @@
-**This page describes main subject elements of Dungeons and Dragons tools data model and systems restrictions.**
+**This page describes main subject elements of Dungeons and Dragons master tools data model and systems restrictions.**
 
-> _Example from different project (**drigexe**, we should delete it later):_
+> _Example from different project (**drigexe**, we should delete it later and rewrite in connection with our thoughts):_
 
 
 
