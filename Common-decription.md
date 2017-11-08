@@ -1,0 +1,1 @@
+**drigexe**, here we can write our ideas about project as they come to our mind:) Pure flow of thought!
