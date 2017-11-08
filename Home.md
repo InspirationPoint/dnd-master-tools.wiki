@@ -26,8 +26,8 @@ enjoying our hobbies and updating our web technologies knowledge through practic
 * PostgreSQL
 
 The solution is provided by **InspirationPoint/IP-dev-team**:
-* drigexe (drigexe@gmail.com)
-* KateDobrilko (katedob1595@gmail.com)
+* @drigexe (drigexe@gmail.com)
+* @KateDobrilko (katedob1595@gmail.com)
 
 Feel free to contact us!:)
 
