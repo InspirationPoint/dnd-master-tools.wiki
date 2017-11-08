@@ -1,6 +1,6 @@
 This page is for design mockup pictures with developers comments about functional elements and expected user experience.
 
-_Example from different project:_
+_Example from different project (**drigexe**, we should delete it later):_
 
 > This section provides a general description of **web pages**, that we plan to use in our project, and **navigation** between them.
 
@@ -13,7 +13,7 @@ _Example from different project:_
 > For navigation ease, hereinafter descriptions of this pages will be separated on  **four following sections**:
 
 
-Pages available for:
+>  Pages available for:
 
  - [administrators](#admin_pages)
  - [company users](#company_pages)
