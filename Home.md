@@ -12,11 +12,9 @@ enjoying our hobbies and updating our web technologies knowledge through practic
 
 **Final project should be useful for Dungeons & Dragons masters as multitask kit for:**
 
-> _(example list! **drigexe**, please, edit it due to your thoughts about it)_
-
 * managing atmosphere soundrack playlists during game session;
 * creeps and NPSs generation
-* game score management
+* score management for battle encounters
 * lore library and world maps
 
 
