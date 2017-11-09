@@ -1,1 +1,1 @@
-> **_People do not lack strength, they lack will_**
+> **_People do not lack strength, they lack will:)_**
