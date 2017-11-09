@@ -1,8 +1,6 @@
 > **drigexe**, here we can write our ideas about project as they come to our mind:) Pure flow of thought!
 
-**KateDobrilko**, in
-***
- my mind, the whole website/program (how should i call it correctly?) is divided into two big and different parts. 
+**KateDobrilko**, _in_ to my mind, the whole website/program (how should i call it correctly?) is divided into two big and different parts. 
 
 In first part we will have:
 * bestiary database, the possibility to add creeps and edit the database itself. Initially on the site, the database will be empty, or will contain a few basic examples for how the creep should looks like on the site and in the database. (for example: giant crab, ogre-mage, rogue-spellcaster etc. ).
